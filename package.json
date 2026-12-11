@@ -1,0 +1,16 @@
+{
+  "name": "rmd-life-expectancy-tables",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IRS life expectancy tables for required minimum distributions as CSV and JSON, with a small lookup function",
+  "type": "module",
+  "exports": {
+    ".": "./js/node.js",
+    "./browser": "./js/rmd-tables.js",
+    "./data": "./data/rmd-tables.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

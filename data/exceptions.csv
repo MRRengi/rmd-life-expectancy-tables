@@ -1,0 +1,7 @@
+row_age,column_age,kind,regulation_prints,other_value,note
+2,5,regulation disagrees with its own mirror cell,88.5,88.6,The number recomputed from the mortality rates agrees with the mirror cell.
+19,35,blank in the regulation,,68.0,The mirror cell of the same table has the number.
+90,76,IRS Publication 590-B (2025) differs from the regulation,14.7,14.8,The number recomputed from the mortality rates agrees with the regulation.
+112,102,IRS Publication 590-B (2025) differs from the regulation,3.3,3.2,The number recomputed from the mortality rates agrees with the regulation.
+112,103,IRS Publication 590-B (2025) differs from the regulation,3.2,3.1,The number recomputed from the mortality rates agrees with the regulation.
+112,107,IRS Publication 590-B (2025) differs from the regulation,3.0,2.9,The number recomputed from the mortality rates agrees with the regulation.

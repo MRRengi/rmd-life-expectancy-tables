@@ -1,0 +1,30 @@
+{
+  "regulation": {
+    "citation": "26 CFR 1.401(a)(9)-9",
+    "title": "Life expectancy and Uniform Lifetime tables",
+    "publisher": "Electronic Code of Federal Regulations (eCFR)",
+    "file": "source/ecfr-26cfr-1.401a9-9.xml",
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-26.xml?part=1&section=1.401(a)(9)-9",
+    "as_of": "2026-12-09",
+    "sha256": "2e6249370b2b47c7001ab26e99b7908413cb7b4937aa11534dd794aee24a7940",
+    "applies_to": "distribution calendar years beginning on or after January 1, 2022"
+  },
+  "federal_register": {
+    "citation": "T.D. 9930, 85 FR 72472, November 12, 2020",
+    "file": "source/federal-register-2020-24723.xml",
+    "url": "https://www.federalregister.gov/documents/full_text/xml/2020/11/12/2020-24723.xml",
+    "downloaded": "2026-12-11",
+    "sha256": "763f47150496779a7c808d528fb736805c2554e06a51ef6bf4848041184b407a",
+    "used_for": "cross-check only"
+  },
+  "publication_590b": {
+    "citation": "IRS Publication 590-B (2025), Appendix B, Table II",
+    "file": "source/irs-p590b-2025-table-ii.csv",
+    "url": "https://www.irs.gov/publications/p590b",
+    "downloaded": "2026-12-11",
+    "sha256_of_page": "9d251ec7d5293a772c0693e3a145a9b5732de6f33c8edba2ddde14bb0015a8d4",
+    "sha256": "42874cf4bbab3dbd09a6f68d2c0bd1d9a5ca74a5b8683c3537c912cab5fa7cd8",
+    "used_for": "cross-check only",
+    "note": "The CSV holds the cells of Table II as the web page prints them. The page itself is not stored here."
+  }
+}

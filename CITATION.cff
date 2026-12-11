@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use these tables, you can cite them as below. Cite the regulation itself for the numbers.
+title: IRS life expectancy tables for required minimum distributions
+abstract: >-
+  The Single Life, Uniform Lifetime and Joint and Last Survivor tables and the mortality rates of
+  26 CFR 1.401(a)(9)-9 as CSV and JSON, built from the eCFR text and tested cell by cell.
+type: dataset
+authors:
+  - given-names: Maksym
+    family-names: Zhuk
+repository-code: https://github.com/MRRengi/rmd-life-expectancy-tables
+license:
+  - MIT
+  - CC0-1.0
+version: 1.0.0
+date-released: 2026-12-11
+references:
+  - type: legal-rule
+    title: 26 CFR 1.401(a)(9)-9, Life expectancy and Uniform Lifetime tables
+    authors:
+      - name: Internal Revenue Service
+    url: https://www.ecfr.gov/current/title-26/section-1.401(a)(9)-9
