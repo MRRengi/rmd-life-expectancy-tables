@@ -96,7 +96,9 @@ python -m unittest discover -s tests
 node --test
 ```
 
-To update after a change in the regulation, run `python scripts/fetch_source.py`, then the build and the tests.
+The numbers change only when the IRS amends the regulation. The current ones have applied since 2022. `python
+scripts/fetch_source.py --check` compares the saved text with the live one. After a change, run the same script without
+`--check`, then the build and the tests.
 
 ## Limits
 
